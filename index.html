@@ -196,21 +196,25 @@
       <div class="container">
         <header class="section-head reveal">
           <h2 id="titulo-proyectos" data-i18n="projects.title">Proyectos</h2>
-          <p data-i18n="projects.intro">Proyectos académicos de mi carrera. Cada tarjeta lleva a su repositorio en GitHub.</p>
+          <p data-i18n="projects.intro">Proyectos personales y académicos de videojuegos, desarrollo de software y bases de datos.</p>
         </header>
 
         <!-- Para actualizar un proyecto: edita las etiquetas de <ul class="tags"> y el href del enlace.
              Los textos viven en assets/js/i18n.js (claves projects.pN.*). -->
         <ul class="project-grid" data-stagger="120" data-cycle="2">
-          <li class="project-card reveal">
-            <div class="project-visual" aria-hidden="true">
-              <svg viewBox="0 0 240 120" focusable="false">
-                <rect class="pv-surface" x="40" y="18" width="160" height="84" rx="10"/>
-                <rect class="pv-accent" x="40" y="18" width="160" height="22" rx="10"/>
-                <rect class="pv-accent" x="40" y="30" width="160" height="10"/>
-                <g class="pv-lines"><line x1="40" y1="58" x2="200" y2="58"/><line x1="40" y1="76" x2="200" y2="76"/><line x1="40" y1="94" x2="200" y2="94"/><line x1="94" y1="40" x2="94" y2="102"/><line x1="148" y1="40" x2="148" y2="102"/></g>
-              </svg>
+          <li class="project-card project-featured reveal">
+            <div class="project-visual"><img src="assets/projects/valatreo.webp" width="1080" height="608" loading="lazy" alt="Valatreo"></div>
+            <div class="project-body">
+              <h3>Valatreo</h3>
+              <p class="project-desc" data-i18n="projects.game"></p>
+              <ul class="tags" data-i18n-attr="aria-label:projects.tech" aria-label="Tecnologías">
+                <li>Godot 4.8</li><li>GDScript</li><li>Pixel art</li>
+              </ul>
+              <button type="button" class="project-link" id="show-game" aria-haspopup="dialog" aria-controls="game-gallery"><span data-i18n="projects.gallery">Ver el juego</span> →</button>
             </div>
+          </li>
+          <li class="project-card reveal">
+            <div class="project-visual" aria-hidden="true"><img src="assets/projects/alumnos.svg" alt="" width="800" height="400" loading="lazy"></div>
             <div class="project-body">
               <h3 data-i18n="projects.p1.title"></h3>
               <p class="project-desc" data-i18n="projects.p1.desc"></p>
@@ -221,14 +225,7 @@
             </div>
           </li>
           <li class="project-card reveal">
-            <div class="project-visual" aria-hidden="true">
-              <svg viewBox="0 0 240 120" focusable="false">
-                <g class="pv-lines"><line x1="120" y1="38" x2="64" y2="88"/><line x1="120" y1="38" x2="176" y2="88"/><line x1="64" y1="88" x2="176" y2="88"/></g>
-                <circle class="pv-accent" cx="120" cy="38" r="16"/>
-                <circle class="pv-ring" cx="64" cy="88" r="16"/>
-                <circle class="pv-ring" cx="176" cy="88" r="16"/>
-              </svg>
-            </div>
+            <div class="project-visual" aria-hidden="true"><img src="assets/projects/ventas.svg" alt="" width="800" height="400" loading="lazy"></div>
             <div class="project-body">
               <h3 data-i18n="projects.p2.title"></h3>
               <p class="project-desc" data-i18n="projects.p2.desc"></p>
@@ -239,13 +236,7 @@
             </div>
           </li>
           <li class="project-card reveal">
-            <div class="project-visual" aria-hidden="true">
-              <svg viewBox="0 0 240 120" focusable="false">
-                <path class="pv-ring" d="M80 36v48c0 8 18 14 40 14s40-6 40-14V36"/>
-                <ellipse class="pv-accent" cx="120" cy="36" rx="40" ry="14"/>
-                <path class="pv-lines" d="M80 58c0 8 18 14 40 14s40-6 40-14"/>
-              </svg>
-            </div>
+            <div class="project-visual" aria-hidden="true"><img src="assets/projects/hoteles.svg" alt="" width="800" height="400" loading="lazy"></div>
             <div class="project-body">
               <h3 data-i18n="projects.p3.title"></h3>
               <p class="project-desc" data-i18n="projects.p3.desc"></p>
@@ -256,14 +247,7 @@
             </div>
           </li>
           <li class="project-card reveal">
-            <div class="project-visual" aria-hidden="true">
-              <svg viewBox="0 0 240 120" focusable="false">
-                <rect class="pv-surface" x="46" y="16" width="148" height="88" rx="10"/>
-                <path class="pv-accent" d="M46 26a10 10 0 0 1 10-10h128a10 10 0 0 1 10 10v8H46z"/>
-                <g class="pv-bar"><rect x="60" y="48" width="56" height="8" rx="4"/><rect x="60" y="66" width="80" height="8" rx="4"/><rect x="60" y="84" width="64" height="8" rx="4"/></g>
-                <rect class="pv-wash" x="150" y="48" width="30" height="44" rx="6"/>
-              </svg>
-            </div>
+            <div class="project-visual" aria-hidden="true"><img src="assets/projects/empleados.svg" alt="" width="800" height="400" loading="lazy"></div>
             <div class="project-body">
               <h3 data-i18n="projects.p4.title"></h3>
               <p class="project-desc" data-i18n="projects.p4.desc"></p>
@@ -306,6 +290,17 @@
         </ol>
       </div>
     </section>
+    <dialog id="game-gallery" aria-labelledby="game-title">
+      <header><h2 id="game-title">Valatreo</h2><form method="dialog"><button class="btn btn-primary" data-i18n="projects.close">Cerrar</button></form></header>
+      <p data-i18n="projects.story"></p>
+      <div class="game-switch">
+        <button type="button" data-shot="mesa" aria-pressed="true" data-i18n="projects.table">Mesa</button>
+        <button type="button" data-shot="tienda" aria-pressed="false" data-i18n="projects.shop">Tienda</button>
+        <button type="button" data-shot="album" aria-pressed="false" data-i18n="projects.album">Colección</button>
+      </div>
+      <img id="game-screen" src="assets/projects/mesa.webp" width="1080" height="608" loading="lazy" alt="Valatreo">
+      <a href="https://github.com/Victor8aa/Valatreo" target="_blank" rel="noopener noreferrer" data-i18n="projects.source">GitHub · Acceso restringido</a>
+    </dialog>
   </main>
 
   <footer class="site-footer">

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+ <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#422051"/><stop offset="1" stop-color="#ba506e"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="white" opacity=".1" fill="none"/></pattern>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#090c2f" flood-opacity=".35"/></filter></defs>
+ <rect width="800" height="400" fill="url(#bg)"/><rect width="800" height="400" fill="url(#grid)"/>
+ <circle cx="610" cy="85" r="230" fill="none" stroke="white" stroke-opacity=".15" stroke-width="52"/>
+ <circle cx="80" cy="410" r="170" fill="#ffc792" opacity=".14"/>
+ <g filter="url(#shadow)">
+<g transform="rotate(-12 400 360)">
+<rect x="121" y="106" width="204" height="249" rx="16" fill="#fff"/>
+<rect x="193" y="120" width="60" height="10" rx="6" fill="#dae3ee"/>
+<circle cx="223" cy="199" r="54" fill="#ffc792"/>
+<circle cx="223" cy="184" r="19" fill="#233257"/>
+<path d="M186 237q37 -65 74 0q-37 29-74 0" fill="#233257"/>
+<rect x="163" y="273" width="120" height="11" rx="6" fill="#233257"/>
+<rect x="180" y="300" width="86" height="9" rx="6" fill="#dae3ee"/>
+</g>
+<g transform="rotate(0 400 360)">
+<rect x="298" y="58" width="204" height="249" rx="16" fill="#fff"/>
+<rect x="370" y="72" width="60" height="10" rx="6" fill="#dae3ee"/>
+<circle cx="400" cy="151" r="54" fill="#9ee1db"/>
+<circle cx="400" cy="136" r="19" fill="#233257"/>
+<path d="M363 189q37 -65 74 0q-37 29-74 0" fill="#233257"/>
+<rect x="340" y="225" width="120" height="11" rx="6" fill="#233257"/>
+<rect x="357" y="252" width="86" height="9" rx="6" fill="#dae3ee"/>
+</g>
+<g transform="rotate(12 400 360)">
+<rect x="475" y="106" width="204" height="249" rx="16" fill="#fff"/>
+<rect x="547" y="120" width="60" height="10" rx="6" fill="#dae3ee"/>
+<circle cx="577" cy="199" r="54" fill="#cdc4fd"/>
+<circle cx="577" cy="184" r="19" fill="#233257"/>
+<path d="M540 237q37 -65 74 0q-37 29-74 0" fill="#233257"/>
+<rect x="517" y="273" width="120" height="11" rx="6" fill="#233257"/>
+<rect x="534" y="300" width="86" height="9" rx="6" fill="#dae3ee"/>
+</g>
+<rect x="339" y="285" width="148" height="64" rx="12" fill="#422051"/>
+<text x="413" y="328" fill="#ffc792" font-family="monospace" font-weight="bold" font-size="32" text-anchor="middle">.CSV</text>
+</g></svg>

@@ -355,3 +355,21 @@
     });
   }
 })();
+
+document.addEventListener('DOMContentLoaded', function () {
+  const modal = document.getElementById('game-gallery');
+  const screen = document.getElementById('game-screen');
+  const buttons = modal.querySelectorAll('[data-shot]');
+  document.getElementById('show-game').addEventListener('click', function () {
+    modal.showModal();
+    modal.scrollTop = 0;
+    screen.alt = 'Valatreo · ' + modal.querySelector('[aria-pressed="true"]').textContent;
+  });
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      buttons.forEach(function (item) { item.setAttribute('aria-pressed', String(item === button)); });
+      screen.src = 'assets/projects/' + button.dataset.shot + '.webp';
+      screen.alt = 'Valatreo · ' + button.textContent;
+    });
+  });
+});

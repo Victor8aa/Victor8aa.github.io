@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+ <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102457"/><stop offset="1" stop-color="#2968ae"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="white" opacity=".1" fill="none"/></pattern>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#090c2f" flood-opacity=".35"/></filter></defs>
+ <rect width="800" height="400" fill="url(#bg)"/><rect width="800" height="400" fill="url(#grid)"/>
+ <circle cx="610" cy="85" r="230" fill="none" stroke="white" stroke-opacity=".15" stroke-width="52"/>
+ <circle cx="80" cy="410" r="170" fill="#52e3de" opacity=".14"/>
+ <g filter="url(#shadow)">
+<rect x="149" y="54" width="466" height="282" rx="18" fill="#fff"/>
+<rect x="149" y="54" width="466" height="44" rx="16" fill="#233257"/>
+<rect x="149" y="78" width="466" height="20" rx="0" fill="#233257"/>
+<circle cx="175" cy="77" r="5" fill="#ff787a"/>
+<circle cx="194" cy="77" r="5" fill="#ffcb72"/>
+<circle cx="213" cy="77" r="5" fill="#52e3de"/>
+<circle cx="190" cy="126" r="14" fill="#52e3de"/>
+<rect x="220" y="121" width="95" height="10" rx="6" fill="#233257"/>
+<rect x="375" y="121" width="73" height="10" rx="6" fill="#dae3ee"/>
+<rect x="480" y="121" width="65" height="10" rx="6" fill="#2968ae"/>
+<circle cx="190" cy="171" r="14" fill="#96adff"/>
+<rect x="220" y="166" width="108" height="10" rx="6" fill="#233257"/>
+<rect x="375" y="166" width="73" height="10" rx="6" fill="#dae3ee"/>
+<rect x="480" y="166" width="65" height="10" rx="6" fill="#2968ae"/>
+<circle cx="190" cy="216" r="14" fill="#dae3ee"/>
+<rect x="220" y="211" width="121" height="10" rx="6" fill="#233257"/>
+<rect x="375" y="211" width="73" height="10" rx="6" fill="#dae3ee"/>
+<rect x="480" y="211" width="65" height="10" rx="6" fill="#2968ae"/>
+<circle cx="190" cy="261" r="14" fill="#52e3de"/>
+<rect x="220" y="256" width="95" height="10" rx="6" fill="#233257"/>
+<rect x="375" y="256" width="73" height="10" rx="6" fill="#dae3ee"/>
+<rect x="480" y="256" width="65" height="10" rx="6" fill="#2968ae"/>
+<circle cx="190" cy="306" r="14" fill="#96adff"/>
+<rect x="220" y="301" width="108" height="10" rx="6" fill="#233257"/>
+<rect x="375" y="301" width="73" height="10" rx="6" fill="#dae3ee"/>
+<rect x="480" y="301" width="65" height="10" rx="6" fill="#2968ae"/>
+<rect x="551" y="110" width="133" height="57" rx="11" fill="#2968ae"/>
+<text x="617" y="147" fill="#fff" font-family="monospace" font-weight="bold" font-size="25" text-anchor="middle">SQL</text>
+<rect x="551" y="187" width="133" height="57" rx="11" fill="#102457"/>
+<text x="617" y="224" fill="#fff" font-family="monospace" font-weight="bold" font-size="25" text-anchor="middle">CSV</text>
+<rect x="551" y="264" width="133" height="57" rx="11" fill="#52e3de"/>
+<text x="617" y="301" fill="#233257" font-family="monospace" font-weight="bold" font-size="25" text-anchor="middle">JSON</text>
+</g></svg>
